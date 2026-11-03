@@ -1,0 +1,135 @@
+/* Distinct visual systems for the six portfolio demos. */
+.demo-shell[data-theme="atelier"] {
+  --demo-bg: #17120f;
+  --demo-panel: #211a15;
+  --demo-line: #9a714b38;
+  --demo-text: #fff5e7;
+  --demo-muted: #c6aa8a;
+  --demo-subtle: #8c7560;
+  --demo-accent: #f1b969;
+  --demo-soft: #3a281b;
+  background: radial-gradient(ellipse at 78% 4%, #bd78472b, transparent 34%), radial-gradient(ellipse at 10% 44%, #80513719, transparent 38%), #17120f;
+  color: var(--demo-text);
+}
+
+.demo-shell[data-theme="violet"] {
+  --demo-bg: #100c1e;
+  --demo-panel: #19142b;
+  --demo-line: #9a7dff38;
+  --demo-text: #f7f1ff;
+  --demo-muted: #b3a8ca;
+  --demo-subtle: #80769b;
+  --demo-accent: #bc9bff;
+  --demo-soft: #292044;
+  background: radial-gradient(ellipse at 50% -5%, #8d62ff30, transparent 38%), radial-gradient(ellipse at 96% 48%, #6449b51a, transparent 34%), #100c1e;
+  color: var(--demo-text);
+}
+
+.demo-shell[data-theme="clinic"] {
+  --demo-bg: #eef7f6;
+  --demo-panel: #ffffff;
+  --demo-line: #cce2df;
+  --demo-text: #153a3d;
+  --demo-muted: #607d80;
+  --demo-subtle: #7c9698;
+  --demo-accent: #087e78;
+  --demo-soft: #d6efeb;
+  background: radial-gradient(ellipse at 76% 3%, #a5e1d94d, transparent 33%), linear-gradient(150deg, #f7fbfa, #edf6f5 60%, #e8f2f1);
+  color: var(--demo-text);
+}
+
+.demo-shell[data-theme="studio"] {
+  --demo-bg: #191320;
+  --demo-panel: #241b2d;
+  --demo-line: #e8a78333;
+  --demo-text: #fff4eb;
+  --demo-muted: #d0b5ac;
+  --demo-subtle: #9b8291;
+  --demo-accent: #ffb17d;
+  --demo-soft: #3a2734;
+  background: radial-gradient(ellipse at 88% 4%, #e58a6b2e, transparent 32%), radial-gradient(ellipse at 12% 38%, #8f65bb22, transparent 38%), #191320;
+  color: var(--demo-text);
+}
+
+.demo-shell[data-theme="terminal"] {
+  --demo-bg: #07110f;
+  --demo-panel: #0e1c19;
+  --demo-line: #78f2bd2d;
+  --demo-text: #e3fff2;
+  --demo-muted: #91b8a7;
+  --demo-subtle: #648777;
+  --demo-accent: #75f2b8;
+  --demo-soft: #123629;
+  background: radial-gradient(ellipse at 50% -10%, #32b27c26, transparent 36%), linear-gradient(180deg, #07110f, #091714 56%, #07110f);
+  color: var(--demo-text);
+}
+
+.demo-shell[data-theme="harvest"] {
+  --demo-bg: #0d1c13;
+  --demo-panel: #15271a;
+  --demo-line: #c5e68e32;
+  --demo-text: #f4f4df;
+  --demo-muted: #bfceaa;
+  --demo-subtle: #859775;
+  --demo-accent: #d7f36f;
+  --demo-soft: #2b4625;
+  background: radial-gradient(ellipse at 78% 4%, #e49c4430, transparent 30%), radial-gradient(ellipse at 5% 28%, #8dbb5b20, transparent 34%), #0d1c13;
+  color: var(--demo-text);
+}
+
+.demo-shell[data-theme="atelier"] .demo-topbar,
+.demo-shell[data-theme="violet"] .demo-topbar,
+.demo-shell[data-theme="clinic"] .demo-topbar,
+.demo-shell[data-theme="studio"] .demo-topbar,
+.demo-shell[data-theme="terminal"] .demo-topbar,
+.demo-shell[data-theme="harvest"] .demo-topbar {
+  border-color: var(--demo-line);
+  background: color-mix(in srgb, var(--demo-bg) 88%, transparent);
+}
+
+.demo-shell[data-theme="clinic"] .demo-brand,
+.demo-shell[data-theme="clinic"] .demo-back-link,
+.demo-shell[data-theme="clinic"] .demo-heading h1,
+.demo-shell[data-theme="clinic"] .demo-section-title,
+.demo-shell[data-theme="clinic"] .demo-metric strong {
+  color: var(--demo-text);
+}
+
+.demo-shell[data-theme="clinic"] .demo-live-status,
+.demo-shell[data-theme="clinic"] .demo-back-link,
+.demo-shell[data-theme="clinic"] .demo-heading p,
+.demo-shell[data-theme="clinic"] .demo-section-subtitle,
+.demo-shell[data-theme="clinic"] .demo-footer,
+.demo-shell[data-theme="clinic"] .demo-metric small {
+  color: var(--demo-muted);
+}
+
+.demo-shell[data-theme="clinic"] .demo-brand-icon,
+.demo-shell[data-theme="clinic"] .demo-built,
+.demo-shell[data-theme="clinic"] .demo-button:not(.demo-button-primary),
+.demo-shell[data-theme="clinic"] .demo-icon-button,
+.demo-shell[data-theme="clinic"] .demo-search,
+.demo-shell[data-theme="clinic"] .demo-chip,
+.demo-shell[data-theme="clinic"] .demo-metric,
+.demo-shell[data-theme="clinic"] .demo-panel {
+  border-color: var(--demo-line);
+  background: #ffffffd9;
+}
+
+.demo-shell[data-theme="clinic"] .demo-button:not(.demo-button-primary),
+.demo-shell[data-theme="clinic"] .demo-icon-button,
+.demo-shell[data-theme="clinic"] .demo-chip {
+  color: #31595b;
+}
+
+.demo-shell[data-theme="clinic"] .demo-search input { color: #173b3d; }
+.demo-shell[data-theme="clinic"] .demo-search input::placeholder { color: #8ba4a4; }
+.demo-shell[data-theme="clinic"] .demo-footer { border-color: var(--demo-line); }
+
+@media (prefers-reduced-motion: no-preference) {
+  .demo-shell[data-theme="atelier"] .shop-feature-art { animation: atelier-float 7s ease-in-out infinite; }
+  .demo-shell[data-theme="terminal"] .pulse-synced i { animation: terminal-pulse 1.8s ease-in-out infinite; }
+}
+
+@keyframes atelier-float { 0%, 100% { transform: translateY(0) rotate(-9deg); } 50% { transform: translateY(-8px) rotate(-6deg); } }
+@keyframes terminal-pulse { 0%, 100% { box-shadow: 0 0 0 0 #75f2b844; } 50% { box-shadow: 0 0 0 5px #75f2b800, 0 0 14px #75f2b8; } }

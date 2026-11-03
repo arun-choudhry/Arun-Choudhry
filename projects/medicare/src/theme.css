@@ -1,0 +1,63 @@
+.demo-shell[data-theme="clinic"] .medicare-trust {
+  border-color: #9bcfca;
+  background: #ffffffbf;
+  color: #276c69;
+}
+.demo-shell[data-theme="clinic"] .med-welcome {
+  border-color: #b9ddd8;
+  background: radial-gradient(circle at 80% 30%, #83d5ca66, transparent 24%), linear-gradient(120deg, #d9f0ec, #f7fbfa 54%, #d6ece8);
+  box-shadow: 0 18px 40px #4b8f8612;
+}
+.demo-shell[data-theme="clinic"] .med-welcome-copy > span,
+.demo-shell[data-theme="clinic"] .med-welcome-card > svg { color: #087e78; }
+.demo-shell[data-theme="clinic"] .med-welcome-copy h2 { color: #16494a; }
+.demo-shell[data-theme="clinic"] .med-welcome-copy p { color: #537a79; }
+.demo-shell[data-theme="clinic"] .med-orbit { border-color: #398e8850; }
+.demo-shell[data-theme="clinic"] .med-spark { color: #07867e; text-shadow: 0 0 18px #48cabb; }
+.demo-shell[data-theme="clinic"] .med-welcome-card {
+  border-color: #b6dcd6;
+  background: #ffffffdb;
+  box-shadow: 0 12px 28px #438b821d;
+}
+.demo-shell[data-theme="clinic"] .med-welcome-card > span { background: #d9f2ee; color: #087e78; }
+.demo-shell[data-theme="clinic"] .med-welcome-card small { color: #5d8582; }
+.demo-shell[data-theme="clinic"] .med-welcome-card b { color: #17484a; }
+.demo-shell[data-theme="clinic"] .med-directory,
+.demo-shell[data-theme="clinic"] .med-appointment { border-color: #cce2df; }
+.demo-shell[data-theme="clinic"] .med-doctor {
+  border-color: #d3e7e4;
+  background: linear-gradient(145deg, #ffffff, #f6fbfa);
+  box-shadow: 0 9px 24px #275c5710;
+}
+.demo-shell[data-theme="clinic"] .med-doctor-name h3 { color: #1b4547; }
+.demo-shell[data-theme="clinic"] .med-doctor-name > div > span,
+.demo-shell[data-theme="clinic"] .med-doctor-info > p { color: #668482; }
+.demo-shell[data-theme="clinic"] .med-doctor-name > b { color: #a4672a; }
+.demo-shell[data-theme="clinic"] .med-next-slot { color: #65817e; }
+.demo-shell[data-theme="clinic"] .med-next-slot b { color: #245958; }
+.demo-shell[data-theme="clinic"] .med-doctor-actions { border-color: #e0edeb; }
+.demo-shell[data-theme="clinic"] .med-doctor-actions > span { color: #64817f; }
+.demo-shell[data-theme="clinic"] .med-appt-row { border-color: #dcebe8; }
+.demo-shell[data-theme="clinic"] .med-appt-row > div b { color: #20494a; }
+.demo-shell[data-theme="clinic"] .med-appt-row > div small,
+.demo-shell[data-theme="clinic"] .med-appt-row > strong { color: #668482; }
+.demo-shell[data-theme="clinic"] .med-appt-icon { background: #ddf3ef; color: #087e78; }
+.demo-shell[data-theme="clinic"] .med-booking {
+  border-color: #c6dfdb;
+  background: #f8fcfb;
+  color: #1b4547;
+  box-shadow: 0 24px 70px #174b4660;
+}
+.demo-shell[data-theme="clinic"] .med-booking-head { border-color: #dcebe8; }
+.demo-shell[data-theme="clinic"] .med-booking-head h2 { color: #1b4547; }
+.demo-shell[data-theme="clinic"] .med-booking-head p,
+.demo-shell[data-theme="clinic"] .med-booking label,
+.demo-shell[data-theme="clinic"] .med-privacy { color: #63817e; }
+.demo-shell[data-theme="clinic"] .med-booking input,
+.demo-shell[data-theme="clinic"] .med-booking select { border-color: #cfe2df; background: #fff; color: #20494a; }
+.demo-shell[data-theme="clinic"] .med-api-error { padding: 9px 12px; border: 1px solid #bfddd9; border-radius: 9px; color: #3c7371; font-size: 10px; }
+.demo-shell[data-theme="clinic"] .med-empty { margin: 0; padding: 16px 0 4px; color: #688583; font-size: 10px; }
+.demo-shell[data-theme="clinic"] .med-account-note { margin: 0 0 13px; color: #668482; font-size: 10px; line-height: 1.5; }
+.demo-shell[data-theme="clinic"] .med-appt-actions { display: flex; flex-direction: column; align-items: end; gap: 5px; }
+.demo-shell[data-theme="clinic"] .med-cancel-button { padding: 4px 8px; border: 1px solid #bfddd9; border-radius: 7px; background: #fff; color: #527572; font: 8px var(--demo-mono); cursor: pointer; }
+.demo-shell[data-theme="clinic"] .med-cancel-button:hover { border-color: #d77569; color: #bf5a50; }

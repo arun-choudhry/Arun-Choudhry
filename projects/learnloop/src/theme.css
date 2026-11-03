@@ -1,0 +1,35 @@
+.demo-shell[data-theme="studio"] .learn-streak {
+  border-color: #e8a78357;
+  background: #ffb17d12;
+  color: #ffc49c;
+}
+.demo-shell[data-theme="studio"] .learn-streak > span { color: #ffb17d; }
+.demo-shell[data-theme="studio"] .learn-stats .demo-metric { border-color: #e8a78330; background: linear-gradient(145deg, #2b2030, #211927); }
+.demo-shell[data-theme="studio"] .learn-sidebar { border-color: #e8a78338; background: linear-gradient(160deg, #2a2030, #201824); }
+.demo-shell[data-theme="studio"] .learn-course-choice { border-color: #e8a78324; background: #ffffff08; }
+.demo-shell[data-theme="studio"] .learn-course-choice:hover,
+.demo-shell[data-theme="studio"] .learn-course-choice.selected { border-color: #ffb17d93; background: linear-gradient(100deg, #ffb17d1d, #bd89d116); }
+.demo-shell[data-theme="studio"] .learn-choice-text b { color: #fff1e8; }
+.demo-shell[data-theme="studio"] .learn-choice-text small { color: #b99ba7; }
+.demo-shell[data-theme="studio"] .learn-sidebar-note { border-color: #e8a78330; background: #ffb17d0d; color: #c8a9a8; }
+.demo-shell[data-theme="studio"] .learn-sidebar-note svg { color: #ffb17d; }
+.demo-shell[data-theme="studio"] .learn-course-hero {
+  border-color: #f4ad7b70;
+  background: radial-gradient(circle at 84% 20%, #f9c79055, transparent 26%), linear-gradient(120deg, #57344d, #38243c 54%, #252039);
+  box-shadow: 0 18px 38px #100b174c;
+}
+.demo-shell[data-theme="studio"] .learn-course-hero h2 { color: #fff5eb; }
+.demo-shell[data-theme="studio"] .learn-course-hero p { color: #e1c0c5; }
+.demo-shell[data-theme="studio"] .learn-hero-symbol { color: #ffd29d; text-shadow: 0 8px 26px #ffb17d63; }
+.demo-shell[data-theme="studio"] .learn-progress { background: #ffffff26; }
+.demo-shell[data-theme="studio"] .learn-progress i { background: linear-gradient(90deg, #ffb17d, #ffd878); box-shadow: 0 0 12px #ffb17d8c; }
+.demo-shell[data-theme="studio"] .learn-lessons,
+.demo-shell[data-theme="studio"] .learn-current { border-color: #e8a78333; background: linear-gradient(145deg, #2b2030, #211925); }
+.demo-shell[data-theme="studio"] .learn-lesson { border-color: #ffffff12; }
+.demo-shell[data-theme="studio"] .learn-lesson.current { border-color: #ffb17d7a; background: #ffb17d12; }
+.demo-shell[data-theme="studio"] .learn-lesson > span:nth-child(2) b { color: #f8e9e8; }
+.demo-shell[data-theme="studio"] .learn-lesson > span:nth-child(2) small { color: #aa929f; }
+.demo-shell[data-theme="studio"] .learn-current > span { color: #ffb17d; }
+.demo-shell[data-theme="studio"] .learn-current h3 { color: #fff1e7; }
+.demo-shell[data-theme="studio"] .learn-current p { color: #c1aab4; }
+.demo-shell[data-theme="studio"] .learn-api-error { padding: 10px 13px; border: 1px solid #e8a78345; border-radius: 10px; background: #ffb17d0d; color: #f4c5a8; font-size: 9px; }

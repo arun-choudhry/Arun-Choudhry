@@ -1,0 +1,8 @@
+node_modules
+dist
+.git
+**/target
+/build-tools
+/maven-tools.zip
+.env
+.env.local

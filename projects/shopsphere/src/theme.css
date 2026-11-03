@@ -1,0 +1,38 @@
+.demo-shell[data-theme="atelier"] .shop-welcome {
+  border-color: #d99c5d50;
+  background: radial-gradient(circle at 92% 0%, #ca874329, transparent 39%), linear-gradient(135deg, #302015, #1d1713 75%);
+}
+.demo-shell[data-theme="atelier"] .shop-welcome > span { color: #f2c47e; }
+.demo-shell[data-theme="atelier"] .shop-welcome p { color: #c5a98a; }
+.demo-shell[data-theme="atelier"] .shop-feature {
+  border-color: #d9a56c66;
+  background: radial-gradient(circle at 74% 50%, #f4c37d6b, transparent 31%), linear-gradient(112deg, #372218, #60402b 55%, #8b5b37);
+}
+.demo-shell[data-theme="atelier"] .shop-feature-copy small,
+.demo-shell[data-theme="atelier"] .shop-feature-tag { color: #f2d8ac; }
+.demo-shell[data-theme="atelier"] .shop-feature-copy > span { color: #f3ddc1; }
+.demo-shell[data-theme="atelier"] .shop-feature-art {
+  border-color: #ffdfa56e;
+  background: radial-gradient(circle at 35% 28%, #ffe8b8, #d8a469 50%, #73442b);
+  box-shadow: 0 24px 48px #140b0877, inset -15px -18px 30px #6e3e26;
+}
+.demo-shell[data-theme="atelier"] .shop-feature-art span { color: #704a32; }
+.demo-shell[data-theme="atelier"] .shop-catalog { border-color: #9b704950; background: linear-gradient(145deg, #211a15, #191411); }
+.demo-shell[data-theme="atelier"] .shop-product { border-color: #8e67453f; background: #2a2019; }
+.demo-shell[data-theme="atelier"] .shop-product:hover { border-color: #f1b9699c; box-shadow: 0 12px 30px #100a066b; }
+.demo-shell[data-theme="atelier"] .shop-product-art:after { border-color: #f1c88d38; }
+.demo-shell[data-theme="atelier"] .shop-product-info small { color: #d2a975; }
+.demo-shell[data-theme="atelier"] .shop-product-info p { color: #b39b82; }
+.demo-shell[data-theme="atelier"] .shop-product-buy > b { color: #ffe4b6; }
+.demo-shell[data-theme="atelier"] .shop-drawer { border-color: #9b704950; background: #1c1511; }
+.demo-shell[data-theme="atelier"] .shop-drawer-head { border-color: #9b704938; }
+.demo-shell[data-theme="atelier"] .shop-cart-line { border-color: #9b704933; }
+.demo-shell[data-theme="atelier"] .shop-empty-bag > span { border-color: #f1b9696b; background: #f1b96912; }
+.demo-shell[data-theme="atelier"] .shop-order-history { margin-top: 14px; padding: 19px; border-color: #9b704950; background: linear-gradient(145deg, #211a15, #191411); }
+.demo-shell[data-theme="atelier"] .shop-order-row { display: grid; grid-template-columns: 1fr auto auto; gap: 18px; padding: 11px 0; border-top: 1px solid #9b704933; color: #c8ad8e; font: 8px var(--demo-mono); }
+.demo-shell[data-theme="atelier"] .shop-order-row b { color: #e5c494; }
+.demo-shell[data-theme="atelier"] .shop-order-row strong { color: #ffe4b6; }
+.demo-shell[data-theme="atelier"] .shop-api-error { padding: 10px 12px; border: 1px solid #ff9b8a55; border-radius: 9px; color: #ffb0a2; font-size: 9px; }
+.demo-shell[data-theme="atelier"] .shop-heart.is-favorite { border-color: #f3a5a0aa; background: #682c27d9; color: #ffaaa4; }
+.demo-shell[data-theme="atelier"] .shop-order-cancel { padding: 5px 7px; border: 1px solid #d6a36d4a; border-radius: 7px; background: transparent; color: #e8b570; font: 7px var(--demo-mono); cursor: pointer; }
+.demo-shell[data-theme="atelier"] .shop-order-cancel:hover { border-color: #ff9b8a; color: #ff9b8a; }

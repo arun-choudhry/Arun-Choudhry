@@ -1,0 +1,144 @@
+services:
+  mailpit:
+    image: axllent/mailpit:v1.27.4
+    container_name: arun-portfolio-mailpit
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:8025:8025"
+
+  portfolio-postgres:
+    image: postgres:16-alpine
+    container_name: arun-portfolio-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: portfolio_apps
+      POSTGRES_USER: portfolio
+      POSTGRES_PASSWORD: portfolio_dev_only
+    ports:
+      - "5432:5432"
+    volumes:
+      - portfolio-postgres-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U portfolio -d portfolio_apps"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  shopsphere-api:
+    image: arun-showcase-apis:local
+    build: { context: ., dockerfile: Dockerfile.apis }
+    restart: unless-stopped
+    environment: &api-env
+      DB_URL: jdbc:postgresql://portfolio-postgres:5432/portfolio_apps
+      DB_USERNAME: portfolio
+      DB_PASSWORD: portfolio_dev_only
+      JWT_SECRET: ${JWT_SECRET:-local-only-change-this-secret-before-deploying-123456789}
+      APP_ALLOWED_ORIGIN: ${APP_ALLOWED_ORIGIN:-http://localhost:4000}
+      MAIL_HOST: "${MAIL_HOST:-mailpit}"
+      MAIL_PORT: "${MAIL_PORT:-1025}"
+      MAIL_USERNAME: "${MAIL_USERNAME:-}"
+      MAIL_PASSWORD: "${MAIL_PASSWORD:-}"
+      MAIL_FROM: "${MAIL_FROM:-no-reply@arunportfolio.local}"
+      MAIL_AUTH: "${MAIL_AUTH:-false}"
+      MAIL_STARTTLS: "${MAIL_STARTTLS:-false}"
+      APP_FRONTEND_ORIGIN: "${APP_FRONTEND_ORIGIN:-http://localhost:4000}"
+      BOOTSTRAP_ADMIN_EMAIL: "${BOOTSTRAP_ADMIN_EMAIL:-}"
+      BOOTSTRAP_ADMIN_PASSWORD: "${BOOTSTRAP_ADMIN_PASSWORD:-}"
+      DB_SCHEMA: shopsphere
+      SERVER_PORT: "8081"
+      APP_PROJECT: shopsphere
+      APP_PUBLIC_API_ORIGIN: ${SHOPSPHERE_PUBLIC_API_ORIGIN:-http://localhost:8081}
+    ports: ["8081:8081"]
+    depends_on:
+      portfolio-postgres:
+        condition: service_healthy
+      mailpit:
+        condition: service_started
+
+  taskflow-api:
+    image: arun-showcase-apis:local
+    build: { context: ., dockerfile: Dockerfile.apis }
+    restart: unless-stopped
+    environment:
+      <<: *api-env
+      DB_SCHEMA: taskflow
+      SERVER_PORT: "8082"
+      APP_PROJECT: taskflow
+      APP_PUBLIC_API_ORIGIN: ${TASKFLOW_PUBLIC_API_ORIGIN:-http://localhost:8082}
+    ports: ["8082:8082"]
+    depends_on:
+      portfolio-postgres:
+        condition: service_healthy
+      mailpit:
+        condition: service_started
+
+  medicare-api:
+    image: arun-showcase-apis:local
+    build: { context: ., dockerfile: Dockerfile.apis }
+    restart: unless-stopped
+    environment:
+      <<: *api-env
+      DB_SCHEMA: medicare
+      SERVER_PORT: "8083"
+      APP_PROJECT: medicare
+      APP_PUBLIC_API_ORIGIN: ${MEDICARE_PUBLIC_API_ORIGIN:-http://localhost:8083}
+    ports: ["8083:8083"]
+    depends_on:
+      portfolio-postgres:
+        condition: service_healthy
+      mailpit:
+        condition: service_started
+
+  learnloop-api:
+    image: arun-showcase-apis:local
+    build: { context: ., dockerfile: Dockerfile.apis }
+    restart: unless-stopped
+    environment:
+      <<: *api-env
+      DB_SCHEMA: learnloop
+      SERVER_PORT: "8084"
+      APP_PROJECT: learnloop
+      APP_PUBLIC_API_ORIGIN: ${LEARNLOOP_PUBLIC_API_ORIGIN:-http://localhost:8084}
+    ports: ["8084:8084"]
+    depends_on:
+      portfolio-postgres:
+        condition: service_healthy
+      mailpit:
+        condition: service_started
+
+  devpulse-api:
+    image: arun-showcase-apis:local
+    build: { context: ., dockerfile: Dockerfile.apis }
+    restart: unless-stopped
+    environment:
+      <<: *api-env
+      DB_SCHEMA: devpulse
+      SERVER_PORT: "8085"
+      APP_PROJECT: devpulse
+      APP_PUBLIC_API_ORIGIN: ${DEVPULSE_PUBLIC_API_ORIGIN:-http://localhost:8085}
+    ports: ["8085:8085"]
+    depends_on:
+      portfolio-postgres:
+        condition: service_healthy
+      mailpit:
+        condition: service_started
+
+  greenbasket-api:
+    image: arun-showcase-apis:local
+    build: { context: ., dockerfile: Dockerfile.apis }
+    restart: unless-stopped
+    environment:
+      <<: *api-env
+      DB_SCHEMA: greenbasket
+      SERVER_PORT: "8086"
+      APP_PROJECT: greenbasket
+      APP_PUBLIC_API_ORIGIN: ${GREENBASKET_PUBLIC_API_ORIGIN:-http://localhost:8086}
+    ports: ["8086:8086"]
+    depends_on:
+      portfolio-postgres:
+        condition: service_healthy
+      mailpit:
+        condition: service_started
+
+volumes:
+  portfolio-postgres-data:

@@ -1,0 +1,52 @@
+.demo-shell[data-theme="terminal"] .pulse-toolbar select,
+.demo-shell[data-theme="terminal"] .pulse-panel-head select {
+  border-color: #75f2b838;
+  background: #0a1713;
+  color: #d3f9e7;
+}
+.demo-shell[data-theme="terminal"] .pulse-toolbar .demo-search { border-color: #75f2b838; background: #0a1713; }
+.demo-shell[data-theme="terminal"] .pulse-toolbar,
+.demo-shell[data-theme="terminal"] .pulse-panel-head,
+.demo-shell[data-theme="terminal"] .pulse-repo-top > div b,
+.demo-shell[data-theme="terminal"] .pulse-activity-row > div b { font-family: var(--demo-mono); }
+.demo-shell[data-theme="terminal"] .pulse-synced { color: #75f2b8; }
+.demo-shell[data-theme="terminal"] .pulse-grid .demo-panel,
+.demo-shell[data-theme="terminal"] .pulse-activity {
+  border-color: #75f2b82b;
+  background: linear-gradient(145deg, #10201b, #0c1916);
+  box-shadow: inset 0 1px #ffffff0b, 0 18px 38px #02090765;
+}
+.demo-shell[data-theme="terminal"] .pulse-contributions {
+  background-image: linear-gradient(#75f2b80b 1px, transparent 1px), linear-gradient(90deg, #75f2b80b 1px, transparent 1px), linear-gradient(145deg, #10201b, #0c1916);
+  background-size: 27px 27px, 27px 27px, auto;
+}
+.demo-shell[data-theme="terminal"] .pulse-bars { border-bottom-color: #75f2b849; }
+.demo-shell[data-theme="terminal"] .pulse-bars i { background: linear-gradient(180deg, #75f2b8, #2b986d); box-shadow: 0 0 12px #75f2b833; }
+.demo-shell[data-theme="terminal"] .pulse-total em { color: #75f2b8; }
+.demo-shell[data-theme="terminal"] .pulse-repo { border-color: #75f2b826; background: #091612cc; }
+.demo-shell[data-theme="terminal"] .pulse-repo-icon { border-color: #75f2b83c; background: #75f2b814; color: #75f2b8; }
+.demo-shell[data-theme="terminal"] .pulse-repo-stats { border-color: #75f2b821; color: #88a99a; }
+.demo-shell[data-theme="terminal"] .pulse-star.starred { color: #ffe17b; }
+.demo-shell[data-theme="terminal"] .pulse-heat-head > div i,
+.demo-shell[data-theme="terminal"] .pulse-heatmap i { border-radius: 3px; }
+.demo-shell[data-theme="terminal"] .pulse-heatmap .heat-1 { background: #17462f; }
+.demo-shell[data-theme="terminal"] .pulse-heatmap .heat-2 { background: #1e7047; }
+.demo-shell[data-theme="terminal"] .pulse-heatmap .heat-3 { background: #2da96c; }
+.demo-shell[data-theme="terminal"] .pulse-heatmap .heat-4 { background: #75f2b8; box-shadow: 0 0 8px #75f2b84d; }
+.demo-shell[data-theme="terminal"] .pulse-activity-row { border-color: #75f2b820; }
+.demo-shell[data-theme="terminal"] .pulse-activity-row:hover { background: #75f2b80b; }
+.demo-shell[data-theme="terminal"] .pulse-activity-arrow { color: #75f2b8; }
+.demo-shell[data-theme="terminal"] .pulse-login-note { display: flex; align-items: center; gap: 12px; margin-bottom: 14px; padding: 12px 15px; border: 1px solid #75f2b838; border-radius: 12px; background: #75f2b80b; color: #75f2b8; }
+.demo-shell[data-theme="terminal"] .pulse-login-note span { display: flex; flex-direction: column; gap: 4px; }
+.demo-shell[data-theme="terminal"] .pulse-login-note b { color: #dffff0; font-size: 10px; }
+.demo-shell[data-theme="terminal"] .pulse-login-note small { color: #8ba99b; font-size: 8px; }
+.demo-shell[data-theme="terminal"] .pulse-api-error { margin: 0 0 13px; padding: 10px 12px; border: 1px solid #ff8c7a55; border-radius: 9px; background: #ff8c7a10; color: #ffb3a7; font-size: 9px; line-height: 1.5; }
+.demo-shell[data-theme="terminal"] .pulse-add-repo { display: flex; gap: 7px; margin: 0 0 12px; }
+.demo-shell[data-theme="terminal"] .pulse-add-repo input { width: 100%; min-width: 0; height: 36px; padding: 0 10px; border: 1px solid #75f2b838; border-radius: 9px; background: #081511; color: #e3fff2; font-size: 9px; }
+.demo-shell[data-theme="terminal"] .pulse-add-repo input::placeholder { color: #648777; }
+.demo-shell[data-theme="terminal"] .pulse-add-repo .demo-button { min-height: 36px; flex: none; }
+.demo-shell[data-theme="terminal"] .pulse-empty { display: flex; flex-direction: column; align-items: center; gap: 8px; padding: 25px 12px; color: #86aa99; text-align: center; font-size: 9px; }
+.demo-shell[data-theme="terminal"] .pulse-empty svg { color: #75f2b8; }
+.demo-shell[data-theme="terminal"] .pulse-empty b { color: #dbf7e8; font-size: 10px; }
+.demo-shell[data-theme="terminal"] .pulse-untrack { width: 26px; height: 26px; display: grid; place-items: center; border: 1px solid #75f2b824; border-radius: 7px; background: transparent; color: #7f9d8e; cursor: pointer; }
+.demo-shell[data-theme="terminal"] .pulse-untrack:hover { color: #ff9e8e; border-color: #ff9e8e66; }

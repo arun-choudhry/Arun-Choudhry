@@ -1,0 +1,36 @@
+.demo-shell[data-theme="harvest"] .green-basket-count {
+  border-color: #d7f36f70;
+  background: #d7f36f14;
+  color: #e7f5be;
+}
+.demo-shell[data-theme="harvest"] .green-basket-count svg { color: #d7f36f; }
+.demo-shell[data-theme="harvest"] .green-welcome {
+  border-color: #c9df8757;
+  background: radial-gradient(circle at 76% 33%, #ffc15b71, transparent 21%), radial-gradient(circle at 85% 95%, #90bd4a42, transparent 42%), linear-gradient(110deg, #304a2a, #1b3b26 55%, #52663b);
+  box-shadow: 0 20px 42px #050c0780;
+}
+.demo-shell[data-theme="harvest"] .green-welcome-copy > span { color: #e6f4ae; }
+.demo-shell[data-theme="harvest"] .green-welcome-copy h2 { color: #fff8df; text-shadow: 0 3px 22px #18271666; }
+.demo-shell[data-theme="harvest"] .green-welcome-copy p { color: #d2dda9; }
+.demo-shell[data-theme="harvest"] .green-sun { background: linear-gradient(140deg, #fff2a3, #ffad55); box-shadow: 0 0 62px #ffc55e80, inset -15px -18px 24px #d57d4c66; }
+.demo-shell[data-theme="harvest"] .green-hills-back { background: linear-gradient(160deg, #92aa54, #4e743b 62%, #285139); }
+.demo-shell[data-theme="harvest"] .green-hills-front { background: linear-gradient(160deg, #c0c865, #6f8b45 68%, #344e33); }
+.demo-shell[data-theme="harvest"] .green-farm-label { border-color: #e8f1bb55; background: #142218c9; color: #ecf4cf; }
+.demo-shell[data-theme="harvest"] .green-market { border-color: #c5e68e3b; background: linear-gradient(145deg, #172a1b, #112117); }
+.demo-shell[data-theme="harvest"] .green-produce-card { border-color: #b8d58142; background: linear-gradient(150deg, #243622, #18261b); }
+.demo-shell[data-theme="harvest"] .green-produce-card:hover { border-color: #d7f36f99; box-shadow: 0 14px 28px #03090480; }
+.demo-shell[data-theme="harvest"] .green-produce-art { background: radial-gradient(circle at 50% 55%, #ed85596b, transparent 43%), linear-gradient(145deg, #493923, #1b2a1d); }
+.demo-shell[data-theme="harvest"] .produce-greens { background: radial-gradient(circle at 50% 55%, #b5d65f70, transparent 46%), linear-gradient(145deg, #395533, #17281d); }
+.demo-shell[data-theme="harvest"] .produce-apple { background: radial-gradient(circle at 50% 55%, #e9955366, transparent 46%), linear-gradient(145deg, #573526, #1c281b); }
+.demo-shell[data-theme="harvest"] .produce-carrot { background: radial-gradient(circle at 50% 55%, #ff9b4c75, transparent 46%), linear-gradient(145deg, #5a3924, #1e291b); }
+.demo-shell[data-theme="harvest"] .produce-basil { background: radial-gradient(circle at 50% 55%, #90c66b63, transparent 46%), linear-gradient(145deg, #315637, #17271c); }
+.demo-shell[data-theme="harvest"] .produce-pear { background: radial-gradient(circle at 50% 55%, #d7dc6e70, transparent 46%), linear-gradient(145deg, #41472c, #1c291b); }
+.demo-shell[data-theme="harvest"] .green-produce-copy > span { color: #c0d896; }
+.demo-shell[data-theme="harvest"] .green-checkout { border-color: #d7f36f66; background: #142419f2; box-shadow: 0 15px 38px #050c0780; }
+.demo-shell[data-theme="harvest"] .green-check-icon { background: #d7f36f20; color: #d7f36f; }
+.demo-shell[data-theme="harvest"] .green-order-history { margin-bottom: 14px; padding: 18px; border-color: #c5e68e3b; background: linear-gradient(145deg, #172a1b, #112117); }
+.demo-shell[data-theme="harvest"] .green-order-row { display: grid; grid-template-columns: 1fr auto auto; gap: 15px; padding: 10px 0; border-top: 1px solid #c5e68e24; color: #b7c99e; font-size: 9px; }
+.demo-shell[data-theme="harvest"] .green-order-row b { color: #f4f4df; }
+.demo-shell[data-theme="harvest"] .green-order-row small { color: #849775; }
+.demo-shell[data-theme="harvest"] .green-order-cancel { padding: 5px 7px; border: 1px solid #c5e68e50; border-radius: 7px; background: transparent; color: #d7f36f; font-size: 8px; cursor: pointer; }
+.demo-shell[data-theme="harvest"] .green-order-cancel:hover { border-color: #ff9f68; color: #ffb070; }

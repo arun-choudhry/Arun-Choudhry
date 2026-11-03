@@ -1,0 +1,4 @@
+CREATE TABLE products (id BIGSERIAL PRIMARY KEY, sku VARCHAR(40) NOT NULL UNIQUE, name VARCHAR(120) NOT NULL, category VARCHAR(48) NOT NULL, price NUMERIC(10,2) NOT NULL CHECK(price>=0), description VARCHAR(240) NOT NULL, stock INTEGER NOT NULL CHECK(stock>=0), active BOOLEAN NOT NULL DEFAULT TRUE);
+CREATE TABLE shop_orders (id BIGSERIAL PRIMARY KEY, user_id BIGINT NOT NULL REFERENCES app_users(id), status VARCHAR(24) NOT NULL, total NUMERIC(10,2) NOT NULL CHECK(total>=0), created_at TIMESTAMPTZ NOT NULL);
+CREATE TABLE shop_order_items (id BIGSERIAL PRIMARY KEY, order_id BIGINT NOT NULL REFERENCES shop_orders(id) ON DELETE CASCADE, product_id BIGINT NOT NULL REFERENCES products(id), quantity INTEGER NOT NULL CHECK(quantity>0), unit_price NUMERIC(10,2) NOT NULL CHECK(unit_price>=0));
+CREATE INDEX idx_shop_orders_user_created ON shop_orders(user_id,created_at DESC);
