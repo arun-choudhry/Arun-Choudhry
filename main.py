@@ -41,7 +41,7 @@ def random_date_in_last_year():
     commit_date = start_date + timedelta(days=random_days, seconds=random_seconds)
     return commit_date
 
-def make_commit(date, repo_path, filename, message="graph-greener!"):
+def make_commit(date, repo_path, filename, message="Arun"):
     filepath = os.path.join(repo_path, filename)
     with open(filepath, "a") as f:
         f.write(f"Commit at {date.isoformat()}\n")
@@ -76,3 +76,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+    #
