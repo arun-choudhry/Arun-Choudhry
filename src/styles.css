@@ -3098,7 +3098,7 @@ button {
   align-items: center;
   padding: 5px 6px 0;
 }
-
+/* Gap */
 .carousel-pagination {
   gap: 7px;
 }

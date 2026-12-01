@@ -7,7 +7,7 @@ export type InteractiveDotCanvasProps = {
   colors?: readonly string[];
   className?: string;
 };
-
+//Particle
 type Particle = {
   originX: number;
   originY: number;
