@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
+import InteractiveDotCanvas from './InteractiveDotCanvas.tsx';
 import {
   ArrowDownRight, ArrowLeft, ArrowRight, ArrowUpRight,
   ArrowDown, Award, BadgeCheck, Check, Code2, Copy, ExternalLink, GitBranch, Layers3, Menu,
@@ -122,7 +123,7 @@ function AboutMeSection({ linkedin }) {
         </div>
         <div className="about-copy">
 
-          <h2>Hello, I am<br /><span>Arun Choudhry</span></h2>
+          <h2 id="about-title">Hello, I am<br /><span>Arun Choudhry</span></h2>
           <div className="professional-summary" aria-labelledby="professional-summary-title">
             <div className="professional-summary-head"><span id="professional-summary-title"><Code2 size={14} /> PROFESSIONAL SUMMARY</span><small>JAVA · REACT · SPRING BOOT</small></div>
             <p>Java & React Full-Stack Developer with a B.Tech in Computer Science, skilled in building responsive web applications using React, Spring Boot, REST APIs, and databases. Currently pursuing CDAC Advanced Computing, with a focus on clean code and practical software solutions.</p>
@@ -201,6 +202,7 @@ function CertificateDialog({ certificate, onClose }) {
 }
 
 function App() {
+  const [bootPhase, setBootPhase] = useState(() => window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'done' : 'loading');
   const [activeProject, setActiveProject] = useState(0);
   const [selectedProject, setSelectedProject] = useState(null);
   const [selectedCertificate, setSelectedCertificate] = useState(null);
@@ -218,6 +220,16 @@ function App() {
   const orbitOffsetRef = useRef(0);
   const lastOrbitInteractionRef = useRef(Date.now());
   const { email, linkedin, name, mobile } = profile;
+
+  useEffect(() => {
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return undefined;
+    const exitTimer = window.setTimeout(() => setBootPhase('leaving'), 4300);
+    const removeTimer = window.setTimeout(() => setBootPhase('done'), 4900);
+    return () => {
+      window.clearTimeout(exitTimer);
+      window.clearTimeout(removeTimer);
+    };
+  }, []);
 
   useEffect(() => {
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return undefined;
@@ -521,6 +533,23 @@ function App() {
 
   return (
     <div className="portfolio-app">
+      {bootPhase !== 'done' && <div className={`boot-splash${bootPhase === 'leaving' ? ' boot-splash-leaving' : ''}`} role="status" aria-label="Loading portfolio">
+        <div className="boot-panel">
+          <div className="boot-panel-topline"><span><i /> ARUN / PORTFOLIO</span><span>INTRO · 01</span></div>
+          <div className="boot-orbit-stage" aria-hidden="true">
+            <i className="boot-orbit boot-orbit-outer" />
+            <i className="boot-orbit boot-orbit-inner" />
+            <span className="boot-orbit-tag boot-tag-java">JAVA</span>
+            <span className="boot-orbit-tag boot-tag-react">REACT</span>
+            <span className="boot-orbit-tag boot-tag-spring">SPRING</span>
+            <div className="boot-mark"><span>&lt;/&gt;</span><i /></div>
+          </div>
+          <div className="boot-identity"><span className="boot-kicker">DESIGN · CODE · BUILD</span><strong>{name}</strong><span className="boot-role">FULL STACK DEVELOPER</span></div>
+          <div className="boot-load-state"><i /><span>Bringing ideas to life</span></div>
+          <div className="boot-progress" aria-hidden="true"><i /></div>
+          <div className="boot-panel-foot"><span>GOOD IDEAS, BUILT WELL</span><span>01 — 05</span></div>
+        </div>
+      </div>}
       <div className="pointer-glow" ref={cursorRef} aria-hidden="true">
         <span className="pointer-glow-halo" />
       </div>
@@ -536,6 +565,7 @@ function App() {
 
       <main>
         <section className="hero section-wrap" id="home">
+          <InteractiveDotCanvas />
           <div className="hero-content" data-reveal>
             <div className="availability glass-chip"><span className="online-dot" /> OPEN TO OPPORTUNITIES <span className="chip-divider"></span></div>
             <h1>Full Stack Developer & <span className="gradient-type">JAVA Developer</span></h1>
