@@ -549,7 +549,7 @@ function App() {
           <div className="boot-progress" aria-hidden="true"><i /></div>
           <div className="boot-panel-foot"><span>GOOD IDEAS, BUILT WELL</span><span>01 — 05</span></div>
         </div>
-      </div>}
+      </div>}//
       <div className="pointer-glow" ref={cursorRef} aria-hidden="true">
         <span className="pointer-glow-halo" />
       </div>
